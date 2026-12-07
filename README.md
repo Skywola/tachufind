@@ -2,39 +2,8 @@
 
 LATEST UPDATE 09-27-2026
 
-This whole folder is going to be deleted in the future; I am going to be releasing
-Tachufind 9.0 so when I have it ready, this folder will be deleted for a short time
-so that Tachufind 9.0 will start out on a clean folder. I do not have a date for this
-yet, I still have coding to do, and you know how that goes, it always takes longer
-then you expect, but, Tachufind 9.0 is going to be awesome.
-
-This program is for learning things fast, and finding things within information you already have.
-
-*** This has the source code uploaded now, but you may need to download the the Chinese tessdata files.  ***
-    I have a photo in the tessdata folder that shows what the folder should contain, it already
-    has some most of the necessary files, but if you are going to use Chinese OCR, you will need to 
-    download the chi_sim.traineddata and the chi_tra.traineddata files if you do not see them.
-    If you try doing OCR on Chinese characters without them you will get an error.
-
-Tachufind speeds up the learning process.
-Text-To-Speech using Windows speech files.
-Tachufind now includes optical character recognition.
-Color or highlight text by selecting the text and clicking a color button.
-Create custom quizzes for self-study with colored text and pictures.
-Study only what you do not know, not what you do know.
-Color text using search-color-replace.
-Return to previous places you have edited with the click of a button.
-Do search-replace within a selected, marked-off area of text.
-Find the first occurrence of a word in the text with a button click.
-Find the last occurrence of a word in the text with a button click.
-Search from cursor location either forward or backward.
-Create sections, and retrieve them in a separate window by section number.
-Create charts, and then retrieve them by section number, chart number.
-Append one quiz to another quiz.
-Add diacritic symbols common to many languages, including Ancient Greek and Latin
-Change selected text between UPPER and lower case, simply by clicking a button
-You can use English language mode, and add Latin, Spanish, French, Italian characters.
-In Greek language mode, you can add many Ancient Greek character modifications.
+This whole folder (short of the files to be re-used) has been removed. 
+This is to make way for Tachufind Version 9!)
 
 
 This program uses TESSERACT, thus I am including the README contents for TESSERACT ALSO here:
