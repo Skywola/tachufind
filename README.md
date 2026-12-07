@@ -1,6 +1,6 @@
 # tachufind
 
-LATEST UPDATE 09-27-2026
+LATEST UPDATE 12-06-2026
 
 This whole folder (short of the files to be re-used) has been removed. 
 This is to make way for Tachufind Version 9!)
