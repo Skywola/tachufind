@@ -4,8 +4,8 @@ LATEST UPDATE 09-27-2026
 
 This whole folder (short of the files to be re-used) has been removed. 
 This is to make way for Tachufind Version 9!)
-
-
+.
+.
 This program uses TESSERACT, thus I am including the README contents for TESSERACT ALSO here:
 
 # Licensed under the Apache License, Version 2.0 (the "License");
